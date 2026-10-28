@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "login": "Bogdan8266",
+  "seed": "#345D6B",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Atearewk",
+    "subtitle": "i Embedded, Hardware Engineer",
+    "typing": true,
+    "avatarShape": "clover",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Ukraine"
+      },
+      {
+        "icon": "code",
+        "label": "Python ·  C++ ·  Dart ·  Bash ·  Kotlin"
+      },
+      {
+        "icon": "star",
+        "label": "Kicad"
+      },
+      {
+        "icon": "star",
+        "label": "PCB"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Schematics & PCB Design"
+      },
+      {
+        "icon": "code",
+        "label": "Fedora/Debian on SBCs & bc 250"
+      },
+      {
+        "icon": "accessible_forward",
+        "label": "Unity & Flutter Enthusiast"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "SYSTEMS & HARDWARE",
+        "items": [
+          {
+            "icon": "brand:amd",
+            "label": "AMD BC 250"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:google",
+            "label": "Material 3 Expressive"
+          }
+        ]
+      },
+      {
+        "title": "TOOLS & SOFT",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:kicad",
+            "label": "Kicad"
+          },
+          {
+            "icon": "brand:easyeda",
+            "label": "Easyeda"
+          },
+          {
+            "icon": "brand:agentskills",
+            "label": "Antigravity"
+          },
+          {
+            "icon": "brand:gnome",
+            "label": "Gnome"
+          }
+        ]
+      },
+      {
+        "title": "MOBILE & GAMEDEV",
+        "items": [
+          {
+            "icon": "brand:unity",
+            "label": "Unity"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C#"
+          },
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:androidstudio",
+            "label": "Android Studio"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {
+      "h616-board": {
+        "icon": "brand:kicad"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/Atearawk"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/Bogdan8266"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@MS4wLjABAAAAwDE1GHiVUOoK0tKLi0Xz9aiZoww1vK7hSn_0F7qZPpj5vr2BApV4tMKSBKl-0qwV?is_from_webapp=1&sender_device=pc"
+      }
+    ],
+    "variant": "chip",
+    "fill": "filled",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://bodya.mom/",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
