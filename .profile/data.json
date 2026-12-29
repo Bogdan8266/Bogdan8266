@@ -1,0 +1,419 @@
+{
+ "key": "ea1a45a0",
+ "stars": 18,
+ "contributions": 182,
+ "repos": 15,
+ "followers": 11,
+ "languages": [
+  [
+   "HTML",
+   638288
+  ],
+  [
+   "Python",
+   307439
+  ],
+  [
+   "C++",
+   303522
+  ],
+  [
+   "Dart",
+   196815
+  ],
+  [
+   "C",
+   117125
+  ],
+  [
+   "CMake",
+   39726
+  ],
+  [
+   "Swift",
+   7251
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 15
+ },
+ "pins": [
+  {
+   "name": "h616-board",
+   "url": "https://github.com/Bogdan8266/h616-board",
+   "text": "8-layer Allwinner H616/618 SBC with DDR3, USB, Wi-Fi/BT and battery power support, designed for embedded Linux.",
+   "fork": false,
+   "stars": 6,
+   "language": "HTML",
+   "topics": [
+    "allwinner",
+    "allwinner-h616",
+    "allwinner-h618",
+    "allwinner-soc",
+    "buildroot",
+    "device-tree",
+    "embedded",
+    "jlcpcb",
+    "kicad",
+    "linux"
+   ]
+  },
+  {
+   "name": "xiaomi-15-linux",
+   "url": "https://github.com/Bogdan8266/xiaomi-15-linux",
+   "text": "Standalone Linux (postmarketOS / Alpine) bringup for Xiaomi 15 (dada / SM8750). Features 120Hz display, touch, dual CS35L43 audio, FastConnect 7900 Wi-Fi, battery telemetry, Phosh desktop, and safe non-destructive dual-boot with Android via slot B",
+   "fork": false,
+   "stars": 7,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "BodyaSync-Compose",
+   "url": "https://github.com/Bogdan8266/BodyaSync-Compose",
+   "text": "A server-first Android Gallery built with Jetpack Compose. Ultra-fast 5KB previews, zero local storage usage, and seamless Telegram Userbot integration. The lightweight, high-speed alternative to Nextcloud Photos.",
+   "fork": true,
+   "stars": 8,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "client-side",
+    "gallery-app",
+    "jetpack-compose",
+    "kotlin",
+    "material-design-3-expressive",
+    "nextcloud-alternative",
+    "performance",
+    "photo-manager",
+    "self-hosted"
+   ]
+  },
+  {
+   "name": "BodyaSync-Server",
+   "url": "https://github.com/Bogdan8266/BodyaSync-Server",
+   "text": "The high-performance brain for Turbo Cloud Gallery. Features Smart RAM caching, aggressive WebP compression, AI-powered memories (Ollama), and direct Telegram file smuggling. Optimized to run fast on low-end hardware.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "backend",
+    "backend-development",
+    "backend-server",
+    "backend-service",
+    "fastapi",
+    "ffmpeg",
+    "image-processing",
+    "image-processing-python",
+    "media-server",
+    "ollama"
+   ]
+  },
+  {
+   "name": "BodyaGram",
+   "url": "https://github.com/Bogdan8266/BodyaGram",
+   "text": "Telegram for Android source",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "kicad-jlc-colorful-silkscreen",
+   "url": "https://github.com/Bogdan8266/kicad-jlc-colorful-silkscreen",
+   "text": "KiCad 9/10 plugin and CLI for exporting JLCPCB multi-color UV silkscreen Gerbers (.FCTS/.FCBS/.FCBO/.FCBM)",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "easyeda",
+    "fcts",
+    "gerber",
+    "jlcpcb",
+    "kicad",
+    "kicad-plugin",
+    "pcb",
+    "pcb-design",
+    "python",
+    "silkscreen"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "BodyaSync-Compose",
+   "url": "https://github.com/Bogdan8266/BodyaSync-Compose",
+   "text": "A server-first Android Gallery built with Jetpack Compose. Ultra-fast 5KB previews, zero local storage usage, and seamless Telegram Userbot integration. The lightweight, high-speed alternative to Nextcloud Photos.",
+   "fork": true,
+   "stars": 8,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "client-side",
+    "gallery-app",
+    "jetpack-compose",
+    "kotlin",
+    "material-design-3-expressive",
+    "nextcloud-alternative",
+    "performance",
+    "photo-manager",
+    "self-hosted"
+   ]
+  },
+  {
+   "name": "xiaomi-15-linux",
+   "url": "https://github.com/Bogdan8266/xiaomi-15-linux",
+   "text": "Standalone Linux (postmarketOS / Alpine) bringup for Xiaomi 15 (dada / SM8750). Features 120Hz display, touch, dual CS35L43 audio, FastConnect 7900 Wi-Fi, battery telemetry, Phosh desktop, and safe non-destructive dual-boot with Android via slot B",
+   "fork": false,
+   "stars": 7,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "h616-board",
+   "url": "https://github.com/Bogdan8266/h616-board",
+   "text": "8-layer Allwinner H616/618 SBC with DDR3, USB, Wi-Fi/BT and battery power support, designed for embedded Linux.",
+   "fork": false,
+   "stars": 6,
+   "language": "HTML",
+   "topics": [
+    "allwinner",
+    "allwinner-h616",
+    "allwinner-h618",
+    "allwinner-soc",
+    "buildroot",
+    "device-tree",
+    "embedded",
+    "jlcpcb",
+    "kicad",
+    "linux"
+   ]
+  },
+  {
+   "name": "kicad-jlc-colorful-silkscreen",
+   "url": "https://github.com/Bogdan8266/kicad-jlc-colorful-silkscreen",
+   "text": "KiCad 9/10 plugin and CLI for exporting JLCPCB multi-color UV silkscreen Gerbers (.FCTS/.FCBS/.FCBO/.FCBM)",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "easyeda",
+    "fcts",
+    "gerber",
+    "jlcpcb",
+    "kicad",
+    "kicad-plugin",
+    "pcb",
+    "pcb-design",
+    "python",
+    "silkscreen"
+   ]
+  },
+  {
+   "name": "ldad",
+   "url": "https://github.com/Bogdan8266/ldad",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "allwinner-v3s-board",
+   "url": "https://github.com/Bogdan8266/allwinner-v3s-board",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "BodyaGram",
+   "url": "https://github.com/Bogdan8266/BodyaGram",
+   "text": "Telegram for Android source",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Nebula.io",
+   "url": "https://github.com/Bogdan8266/Nebula.io",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Fuzz-Face-By-Sergiy",
+   "url": "https://github.com/Bogdan8266/Fuzz-Face-By-Sergiy",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "rx580-2048sp-soyo-bios",
+   "url": "https://github.com/Bogdan8266/rx580-2048sp-soyo-bios",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Bogdan8266",
+   "url": "https://github.com/Bogdan8266/Bogdan8266",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "BodyaSync-Server",
+   "url": "https://github.com/Bogdan8266/BodyaSync-Server",
+   "text": "The high-performance brain for Turbo Cloud Gallery. Features Smart RAM caching, aggressive WebP compression, AI-powered memories (Ollama), and direct Telegram file smuggling. Optimized to run fast on low-end hardware.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "backend",
+    "backend-development",
+    "backend-server",
+    "backend-service",
+    "fastapi",
+    "ffmpeg",
+    "image-processing",
+    "image-processing-python",
+    "media-server",
+    "ollama"
+   ]
+  },
+  {
+   "name": "BodyaSync-Gallery",
+   "url": "https://github.com/Bogdan8266/BodyaSync-Gallery",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "BodyaSync",
+   "url": "https://github.com/Bogdan8266/BodyaSync",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Flutter-gallery-server",
+   "url": "https://github.com/Bogdan8266/Flutter-gallery-server",
+   "text": "flutter modile gallery with server",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
