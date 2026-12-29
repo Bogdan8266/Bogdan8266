@@ -1,17 +1,13 @@
 {
- "key": "47782316",
- "stars": 18,
- "contributions": 183,
+ "key": "fe5abc5c",
+ "stars": 19,
+ "contributions": 193,
  "repos": 15,
  "followers": 11,
  "languages": [
   [
-   "HTML",
-   638288
-  ],
-  [
    "Python",
-   330548
+   328106
   ],
   [
    "C++",
@@ -20,6 +16,10 @@
   [
    "Dart",
    196815
+  ],
+  [
+   "HTML",
+   146061
   ],
   [
    "C",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 14,
     "day": 29,
     "today": true
    },
@@ -142,7 +142,7 @@
    "text": "8-layer Allwinner H616/618 SBC with DDR3, USB, Wi-Fi/BT and battery power support, designed for embedded Linux.",
    "fork": false,
    "stars": 6,
-   "language": "HTML",
+   "language": null,
    "topics": [
     "allwinner",
     "allwinner-h616",
@@ -163,7 +163,17 @@
    "fork": false,
    "stars": 7,
    "language": "Shell",
-   "topics": []
+   "topics": [
+    "alpine-linux",
+    "dada",
+    "embedded-linux",
+    "mainline-linux",
+    "mainline-linux-kernel",
+    "postmarketos",
+    "postmarketos-port",
+    "sm8750",
+    "xiaomi-15"
+   ]
   },
   {
    "name": "BodyaSync-Compose",
@@ -186,40 +196,11 @@
    ]
   },
   {
-   "name": "BodyaSync-Server",
-   "url": "https://github.com/Bogdan8266/BodyaSync-Server",
-   "text": "The high-performance brain for Turbo Cloud Gallery. Features Smart RAM caching, aggressive WebP compression, AI-powered memories (Ollama), and direct Telegram file smuggling. Optimized to run fast on low-end hardware.",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "backend",
-    "backend-development",
-    "backend-server",
-    "backend-service",
-    "fastapi",
-    "ffmpeg",
-    "image-processing",
-    "image-processing-python",
-    "media-server",
-    "ollama"
-   ]
-  },
-  {
-   "name": "BodyaGram",
-   "url": "https://github.com/Bogdan8266/BodyaGram",
-   "text": "Telegram for Android source",
-   "fork": true,
-   "stars": 1,
-   "language": "Java",
-   "topics": []
-  },
-  {
    "name": "kicad-jlc-colorful-silkscreen",
    "url": "https://github.com/Bogdan8266/kicad-jlc-colorful-silkscreen",
    "text": "KiCad 9/10 plugin and CLI for exporting JLCPCB multi-color UV silkscreen Gerbers (.FCTS/.FCBS/.FCBO/.FCBM)",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Python",
    "topics": [
     "easyeda",
@@ -232,6 +213,45 @@
     "pcb-design",
     "python",
     "silkscreen"
+   ]
+  },
+  {
+   "name": "ldad",
+   "url": "https://github.com/Bogdan8266/ldad",
+   "text": "Heart-shaped interactive PCB gift with ATtiny1616, 30 charlieplexed LEDs, LIS3DH accelerometer, capacitive touch, POV air-writing, CR2032 power, and JLCPCB multi-color UV silkscreen exported from KiCad.",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": [
+    "art-pcb",
+    "attiny1616",
+    "capacitive-touch",
+    "capacitive-touch-sensor",
+    "charlieplexing",
+    "colorful-silkscreen",
+    "embedded-c",
+    "jlcpcb",
+    "kicad",
+    "kicad-pcb"
+   ]
+  },
+  {
+   "name": "allwinner-v3s-board",
+   "url": "https://github.com/Bogdan8266/allwinner-v3s-board",
+   "text": "Compact 50x40 mm single-sided 2-layer Allwinner V3s devboard (64 MB DDR2 in-package, EA3036, USB-C, microSD), designed in KiCad for hot-plate assembly and JLCPCB multi-color UV silkscreen.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "allwinner",
+    "art-pcb",
+    "embedded-linux",
+    "jlcpcb",
+    "kicad",
+    "open-hardware",
+    "pcb",
+    "pcb-design",
+    "v3s"
    ]
   }
  ],
@@ -263,7 +283,17 @@
    "fork": false,
    "stars": 7,
    "language": "Shell",
-   "topics": []
+   "topics": [
+    "alpine-linux",
+    "dada",
+    "embedded-linux",
+    "mainline-linux",
+    "mainline-linux-kernel",
+    "postmarketos",
+    "postmarketos-port",
+    "sm8750",
+    "xiaomi-15"
+   ]
   },
   {
    "name": "h616-board",
@@ -271,7 +301,7 @@
    "text": "8-layer Allwinner H616/618 SBC with DDR3, USB, Wi-Fi/BT and battery power support, designed for embedded Linux.",
    "fork": false,
    "stars": 6,
-   "language": "HTML",
+   "language": null,
    "topics": [
     "allwinner",
     "allwinner-h616",
@@ -290,7 +320,7 @@
    "url": "https://github.com/Bogdan8266/kicad-jlc-colorful-silkscreen",
    "text": "KiCad 9/10 plugin and CLI for exporting JLCPCB multi-color UV silkscreen Gerbers (.FCTS/.FCBS/.FCBO/.FCBM)",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Python",
    "topics": [
     "easyeda",
@@ -308,20 +338,41 @@
   {
    "name": "ldad",
    "url": "https://github.com/Bogdan8266/ldad",
-   "text": "",
+   "text": "Heart-shaped interactive PCB gift with ATtiny1616, 30 charlieplexed LEDs, LIS3DH accelerometer, capacitive touch, POV air-writing, CR2032 power, and JLCPCB multi-color UV silkscreen exported from KiCad.",
    "fork": false,
    "stars": 1,
    "language": "C",
-   "topics": []
+   "topics": [
+    "art-pcb",
+    "attiny1616",
+    "capacitive-touch",
+    "capacitive-touch-sensor",
+    "charlieplexing",
+    "colorful-silkscreen",
+    "embedded-c",
+    "jlcpcb",
+    "kicad",
+    "kicad-pcb"
+   ]
   },
   {
    "name": "allwinner-v3s-board",
    "url": "https://github.com/Bogdan8266/allwinner-v3s-board",
-   "text": "",
+   "text": "Compact 50x40 mm single-sided 2-layer Allwinner V3s devboard (64 MB DDR2 in-package, EA3036, USB-C, microSD), designed in KiCad for hot-plate assembly and JLCPCB multi-color UV silkscreen.",
    "fork": false,
    "stars": 1,
    "language": null,
-   "topics": []
+   "topics": [
+    "allwinner",
+    "art-pcb",
+    "embedded-linux",
+    "jlcpcb",
+    "kicad",
+    "open-hardware",
+    "pcb",
+    "pcb-design",
+    "v3s"
+   ]
   },
   {
    "name": "BodyaGram",
