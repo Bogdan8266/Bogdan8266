@@ -1,6 +1,6 @@
 {
- "key": "3d6a9f6",
- "stars": 19,
+ "key": "779ec23f",
+ "stars": 21,
  "contributions": 193,
  "repos": 15,
  "followers": 11,
@@ -153,7 +153,7 @@
    "url": "https://github.com/Bogdan8266/h616-board",
    "text": "8-layer Allwinner H616/618 SBC with DDR3, USB, Wi-Fi/BT and battery power support, designed for embedded Linux.",
    "fork": false,
-   "stars": 6,
+   "stars": 8,
    "language": null,
    "topics": [
     "allwinner",
@@ -269,6 +269,26 @@
  ],
  "all": [
   {
+   "name": "h616-board",
+   "url": "https://github.com/Bogdan8266/h616-board",
+   "text": "8-layer Allwinner H616/618 SBC with DDR3, USB, Wi-Fi/BT and battery power support, designed for embedded Linux.",
+   "fork": false,
+   "stars": 8,
+   "language": null,
+   "topics": [
+    "allwinner",
+    "allwinner-h616",
+    "allwinner-h618",
+    "allwinner-soc",
+    "buildroot",
+    "device-tree",
+    "embedded",
+    "jlcpcb",
+    "kicad",
+    "linux"
+   ]
+  },
+  {
    "name": "BodyaSync-Compose",
    "url": "https://github.com/Bogdan8266/BodyaSync-Compose",
    "text": "A server-first Android Gallery built with Jetpack Compose. Ultra-fast 5KB previews, zero local storage usage, and seamless Telegram Userbot integration. The lightweight, high-speed alternative to Nextcloud Photos.",
@@ -305,26 +325,6 @@
     "postmarketos-port",
     "sm8750",
     "xiaomi-15"
-   ]
-  },
-  {
-   "name": "h616-board",
-   "url": "https://github.com/Bogdan8266/h616-board",
-   "text": "8-layer Allwinner H616/618 SBC with DDR3, USB, Wi-Fi/BT and battery power support, designed for embedded Linux.",
-   "fork": false,
-   "stars": 6,
-   "language": null,
-   "topics": [
-    "allwinner",
-    "allwinner-h616",
-    "allwinner-h618",
-    "allwinner-soc",
-    "buildroot",
-    "device-tree",
-    "embedded",
-    "jlcpcb",
-    "kicad",
-    "linux"
    ]
   },
   {
